@@ -1,0 +1,28 @@
+{
+  "stories": [
+    {
+      "id": "US-001",
+      "user": "Ana",
+      "requirement": "Consultar historial",
+      "description": "Ver historial de compras.",
+      "priority": "Alta",
+      "status": "Nueva",
+      "points": 5,
+      "createdAt": "2025-09-21",
+      "acceptanceCriteria": ["Lista de compras", "Filtro por fecha"],
+      "tags": ["historial","perfil"]
+    },
+    {
+      "id": "US-002",
+      "user": {"name": "Luis"},
+      "requirement": "Exportar a CSV",
+      "description": "Exportar movimientos a CSV.",
+      "priority": "Media",
+      "status": "En progreso",
+      "points": 3,
+      "createdAt": "2025-09-22",
+      "acceptanceCriteria": ["Abrir en Excel"],
+      "tags": ["export","csv"]
+    }
+  ]
+}
