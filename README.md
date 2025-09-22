@@ -1,22 +1,22 @@
 # JSON to CSV Desktop
 
-Aplicación de escritorio en **Java 17** que convierte archivos **JSON** de Historias de Usuario en archivos **CSV** utilizando **Jackson** y **OpenCSV**.
+Desktop application in **Java 17** that converts **JSON** files of User Stories into **CSV** files using **Jackson** and **OpenCSV**.
 
 ---
 
-## 🚀 Requisitos
-- Java 17 o superior
+## 🚀 Requirements
+- Java 17 or higher
 - Apache Maven 3.8+
-- IntelliJ IDEA (opcional, para desarrollo)
+- IntelliJ IDEA (optional, for development)
 
 ---
 
-## 📂 Estructura del Proyecto
+## 📂 Project Structure
 json-to-csv-desktop/
 ├── data/
-│ ├── sample-userstories.json # Archivo JSON de ejemplo
+│ ├── sample-userstories.json # Sample JSON file
 │ └── output/
-│ └── userstories.csv # Archivo CSV generado
+│ └── userstories.csv # Generated CSV file
 ├── src/
 │ └── main/java/com/technoready/j2c/
 │ ├── UserStory.java
@@ -29,13 +29,17 @@ json-to-csv-desktop/
 
 ---
 
-## ▶️ Ejecución
+## ▶️ Execution
 
-### Desde IntelliJ IDEA
-1. Abrir el proyecto en IntelliJ.
-2. Ejecutar la clase `UserStoriesApp`.
-3. El archivo generado estará en `data/output/userstories.csv`.
+### From IntelliJ IDEA
+1. Open the project in IntelliJ.
+2. Run the class `UserStoriesApp`.
+3. The generated file will be located at `data/output/userstories.csv`.
 
-### Desde consola con Maven
+### From Maven Console
 ```bash
 mvn clean compile exec:java -Dexec.mainClass="com.technoready.j2c.UserStoriesApp"
+
+---
+
+
