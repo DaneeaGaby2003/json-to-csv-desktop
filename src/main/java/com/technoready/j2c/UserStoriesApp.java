@@ -15,7 +15,7 @@ public class UserStoriesApp {
             }
 
             CsvWriter.Options opt = new CsvWriter.Options();
-            opt.delimiter = ';';      // Cambia a ',' si tu Excel está en inglés/US
+            opt.delimiter = ';';      //
             opt.quoteAll  = true;
             opt.writeUtf8Bom = true;
 
